@@ -1,0 +1,8 @@
+{
+"name": "CS AI Nexora Studio",
+"short_name": "CS AI",
+"start_url": "/",
+"display": "standalone",
+"background_color": "#FFFDF5",
+"theme_color": "#FFD23F"
+}

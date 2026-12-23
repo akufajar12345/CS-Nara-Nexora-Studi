@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CS AI Nexora Studio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<div class="app-container">
+<aside class="sidebar">
+<div class="brand">
+<h2>Nexora Studio</h2>
+<p>AI CS Portal</p>
+</div>
+<button id="btn-new-chat" class="btn-brutal yellow">💬 New Chat</button>
+<div class="progress-container">
+<div class="progress-label">
+<span>Kejelasan Kebutuhan</span>
+<span id="progress-percent">0%</span>
+</div>
+<div class="progress-bar-bg">
+<div id="progress-bar-fill" class="progress-bar-fill" style="width: 0%;"></div>
+</div>
+</div>
+<div class="stage-tracker">
+<h3>Tahap Project</h3>
+<ul>
+<li id="stage-curhat" class="active">1. Curhat</li>
+<li id="stage-flowchart">2. Flowchart</li>
+<li id="stage-uiux">3. UI/UX</li>
+<li id="stage-selesai">4. Selesai</li>
+</ul>
+</div>
+<div class="history-panel" id="history-panel" style="display:none;">
+<h3>Riwayat Chat</h3>
+<ul id="history-list"></ul>
+</div>
+<div class="agent-roster">
+<h3>Tim AI (Dibelakang Layar)</h3>
+<div class="agent-card" id="agent-pm">
+<span class="badge yellow">PM</span>
+<div>
+<strong>Arya</strong>
+<p>Project Manager</p>
+</div>
+</div>
+<div class="agent-card" id="agent-da">
+<span class="badge blue">DA</span>
+<div>
+<strong>Bima</strong>
+<p>Data Analyst</p>
+</div>
+</div>
+<div class="agent-card" id="agent-ui">
+<span class="badge coral">UI</span>
+<div>
+<strong>Citra</strong>
+<p>UI/UX Designer</p>
+</div>
+</div>
+</div>
+<button id="btn-reset" class="btn-brutal red">Mulai Ulang</button>
+</aside>
+<main class="chat-main">
+<header class="chat-header">
+<h1>Customer Service AI</h1>
+<span id="current-agent-indicator" class="badge yellow">Nara (Nexora CS)</span>
+</header>
+<div id="chat-box" class="chat-box"></div>
+<div id="interactive-area" class="interactive-area"></div>
+<form id="chat-form" class="chat-form">
+<button type="button" id="btn-mic" class="btn-brutal blue" title="Bicara dengan suara">🎤</button>
+<input type="text" id="chat-input" placeholder="Ketik pesan atau klik mic..." autocomplete="off">
+<button type="submit" class="btn-brutal yellow">Kirim</button>
+</form>
+<div id="mic-status" class="mic-status"></div>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
